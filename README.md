@@ -11,4 +11,4 @@ Fun facts
 - Coffee brings me happiness ☕  
 - Love anime, K-dramas, and K-pop
 
-Let’s make something cute and code-y! 💕
+Let’s make something cute and code-y!
